@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124466325598965760"
+      ]
+    },
+    "author_id": "1732356232290222080",
+    "conversation_id": "2124432265229017133",
+    "created_at": "2026-11-22T11:33:39.000Z",
+    "display_text_range": [
+      12,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T12:33:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124466332792197150"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1531131894850527232",
+          "start": 0,
+          "username": "hangslaali"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/r7VJorFez3",
+          "end": 89,
+          "expanded_url": "https://x.com/8964_Y/status/2124466332792197150/photo/1",
+          "media_key": "3_2124466325598965760",
+          "start": 66,
+          "url": "https://t.co/r7VJorFez3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124466332792197150",
+    "in_reply_to_user_id": "1531131894850527232",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124466325598965760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124465254822543677",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hangslaali 这母的挂我，然后我就挂她了，然后我后来觉得这种东西挂在主页太难看了，我删掉了后她以为我怕了，我就只能开大了 https://t.co/r7VJorFez3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2124466325598965760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXue3gKbEAAEtzP.jpg",
+        "width": 952
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124466325598965760"
+          ]
+        },
+        "author_id": "1732356232290222080",
+        "conversation_id": "2124432265229017133",
+        "created_at": "2026-11-22T11:33:39.000Z",
+        "display_text_range": [
+          12,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:33:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124466332792197150"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1531131894850527232",
+              "start": 0,
+              "username": "hangslaali"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/r7VJorFez3",
+              "end": 89,
+              "expanded_url": "https://x.com/8964_Y/status/2124466332792197150/photo/1",
+              "media_key": "3_2124466325598965760",
+              "start": 66,
+              "url": "https://t.co/r7VJorFez3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124466332792197150",
+        "in_reply_to_user_id": "1531131894850527232",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124466325598965760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124465254822543677",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hangslaali 这母的挂我，然后我就挂她了，然后我后来觉得这种东西挂在主页太难看了，我删掉了后她以为我怕了，我就只能开大了 https://t.co/r7VJorFez3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1531131894850527232",
+        "conversation_id": "2124432265229017133",
+        "created_at": "2026-11-22T11:29:22.000Z",
+        "display_text_range": [
+          8,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:29:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124465254822543677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1732356232290222080",
+              "start": 0,
+              "username": "8964_Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124465254822543677",
+        "in_reply_to_user_id": "1732356232290222080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124432265229017133",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@8964_Y 这是怎么了呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2124466332792197150",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7853,
+          "following_count": 713,
+          "like_count": 28077,
+          "listed_count": 20,
+          "media_count": 1324,
+          "tweet_count": 18877
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-30T04:34:38.000Z",
+        "description": "是个看猫账户",
+        "id": "1531131894850527232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124465254822543677",
+        "name": "???",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1531131894850527232/1794473829",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123809829970153472/vLCEi9oW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 520,
+          "like_count": 351,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 1152
+        },
+        "url": "",
+        "username": "hangslaali",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

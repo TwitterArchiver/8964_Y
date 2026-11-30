@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_1982328887351615488"
+      ],
+      "media_source_tweet_id": [
+        "1982329067274916117"
+      ]
+    },
+    "author_id": "1732356232290222080",
+    "conversation_id": "2116798542794899827",
+    "created_at": "2026-11-01T07:44:35.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T08:44:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116798542794899827"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1119940986065440773",
+          "start": 3,
+          "username": "Renge_Mercuro"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rRc7ZAE17b",
+          "end": 57,
+          "expanded_url": "https://x.com/Renge_Mercuro/status/1982329067274916117/video/1",
+          "media_key": "13_1982328887351615488",
+          "start": 34,
+          "url": "https://t.co/rRc7ZAE17b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116798542794899827",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_1982328887351615488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 139
+    },
+    "referenced_tweets": [
+      {
+        "id": "1982329067274916117",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Renge_Mercuro: 動画ﾃﾞｽ  かわいい？✝︎ https://t.co/rRc7ZAE17b"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11976,
+        "height": 960,
+        "media_key": "13_1982328887351615488",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1982328887351615488/img/V0IlNf3JsFhH2Zwc.jpg",
+        "public_metrics": {
+          "view_count": 7672
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1982328887351615488/vid/avc1/320x426/PB0ETyTLv-jophQ0.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1982328887351615488/vid/avc1/480x640/g-3foKlPjv6Qz-Be.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1982328887351615488/vid/avc1/720x960/tJAiIn-xqE3KWw3_.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1982328887351615488/pl/Yqt8hpxasdDBAC6w.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1982328887351615488"
+          ],
+          "media_source_tweet_id": [
+            "1982329067274916117"
+          ]
+        },
+        "author_id": "1732356232290222080",
+        "conversation_id": "2116798542794899827",
+        "created_at": "2026-11-01T07:44:35.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:44:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116798542794899827"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1119940986065440773",
+              "start": 3,
+              "username": "Renge_Mercuro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rRc7ZAE17b",
+              "end": 57,
+              "expanded_url": "https://x.com/Renge_Mercuro/status/1982329067274916117/video/1",
+              "media_key": "13_1982328887351615488",
+              "start": 34,
+              "url": "https://t.co/rRc7ZAE17b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116798542794899827",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_1982328887351615488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 139
+        },
+        "referenced_tweets": [
+          {
+            "id": "1982329067274916117",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Renge_Mercuro: 動画ﾃﾞｽ  かわいい？✝︎ https://t.co/rRc7ZAE17b"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1982328887351615488"
+          ]
+        },
+        "author_id": "1119940986065440773",
+        "conversation_id": "1982329067274916117",
+        "created_at": "2025-10-26T06:10:54.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2025-10-26T07:10:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1982329067274916117"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rRc7ZAE17b",
+              "end": 38,
+              "expanded_url": "https://x.com/Renge_Mercuro/status/1982329067274916117/video/1",
+              "media_key": "13_1982328887351615488",
+              "start": 15,
+              "url": "https://t.co/rRc7ZAE17b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1982329067274916117",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_1982328887351615488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 87,
+          "impression_count": 32800,
+          "like_count": 1627,
+          "quote_count": 9,
+          "reply_count": 28,
+          "retweet_count": 139
+        },
+        "reply_settings": "everyone",
+        "text": "動画ﾃﾞｽ  かわいい？✝︎ https://t.co/rRc7ZAE17b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2116798542794899827",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793052183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7527,
+          "following_count": 723,
+          "like_count": 27328,
+          "listed_count": 20,
+          "media_count": 1284,
+          "tweet_count": 18258
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-21T12:28:33.000Z",
+        "description": "紫担当🐺🪷 @Mercuro_info #レンレン病 @renren_inugoya シナモンとセブンスターが好きです",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 26,
+                "start": 20,
+                "tag": "レンレン病"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "Mercuro_info"
+              },
+              {
+                "end": 42,
+                "start": 27,
+                "username": "renren_inugoya"
+              }
+            ]
+          }
+        },
+        "id": "1119940986065440773",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116797663735853064",
+        "name": "紫月 レンゲ 【 マーキュロ 】",
+        "pinned_tweet_id": "2110690053567758382",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1119940986065440773/1630673576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110693421908369408/jTGtCPrn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26852,
+          "following_count": 342,
+          "like_count": 21958,
+          "listed_count": 218,
+          "media_count": 247,
+          "tweet_count": 7083
+        },
+        "url": "",
+        "username": "Renge_Mercuro",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2125491975029973365",
+    "created_at": "2026-11-25T07:29:11.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T08:29:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125491975029973365"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2027418011301486592",
+          "start": 3,
+          "username": "rawmeatrot"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125491975029973365",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125334570958799131",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rawmeatrot: literally me"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2125491975029973365",
+        "created_at": "2026-11-25T07:29:11.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T08:29:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125491975029973365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2027418011301486592",
+              "start": 3,
+              "username": "rawmeatrot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125491975029973365",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125334570958799131",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rawmeatrot: literally me"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2027418011301486592",
+        "conversation_id": "2125334570958799131",
+        "created_at": "2026-11-24T21:03:43.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T22:03:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125334570958799131"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/pinnqtroon/sta…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/pinnqtroon/status/2125255269772919046",
+              "start": 13,
+              "url": "https://t.co/xlnjR9Ywhc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125334570958799131",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 1636,
+          "like_count": 246,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125255269772919046",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "literally me https://t.co/xlnjR9Ywhc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2125491975029973365",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7860,
+          "following_count": 713,
+          "like_count": 28130,
+          "listed_count": 20,
+          "media_count": 1326,
+          "tweet_count": 18918
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-27T16:18:25.000Z",
+        "description": "🌲 𝙩𝙤𝙢𝙗𝙤𝙮 𝙤𝙧 𝙖𝙣𝙤𝙩𝙝𝙚𝙧 𝙩𝙝𝙞𝙣𝙜 🌲\n𝙖𝙡𝙩: @rawmeatflesh",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 33,
+                "username": "rawmeatflesh"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rawmeatrott.straw.page",
+                "end": 23,
+                "expanded_url": "https://rawmeatrott.straw.page",
+                "start": 0,
+                "url": "https://t.co/R1RBHKO2PB"
+              }
+            ]
+          }
+        },
+        "id": "2027418011301486592",
+        "is_identity_verified": false,
+        "location": "𝙛𝙤𝙧𝙚𝙨𝙩",
+        "most_recent_tweet_id": "2125457646736277574",
+        "name": "🌲ᛉ 𝙍𝙊𝙏 ᛉ🌲",
+        "pinned_tweet_id": "2103024219411894293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2027418011301486592/1795329256",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124505253341024256/7J1wZers_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10297,
+          "following_count": 2076,
+          "like_count": 48239,
+          "listed_count": 17,
+          "media_count": 3731,
+          "tweet_count": 20879
+        },
+        "url": "https://t.co/R1RBHKO2PB",
+        "username": "rawmeatrot",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

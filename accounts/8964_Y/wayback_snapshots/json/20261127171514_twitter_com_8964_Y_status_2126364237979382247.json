@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2126364237979382247",
+    "created_at": "2026-11-27T17:15:14.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T18:15:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126364237979382247"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1643249367263105026",
+          "start": 3,
+          "username": "honglian7774077"
+        },
+        {
+          "end": 32,
+          "id": "1896313785989623808",
+          "start": 21,
+          "username": "sylvii1932"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126364237979382247",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126041825681260893",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @honglian7774077: @sylvii1932 怪不得希特勒是自杀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2126364237979382247",
+        "created_at": "2026-11-27T17:15:14.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:15:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126364237979382247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1643249367263105026",
+              "start": 3,
+              "username": "honglian7774077"
+            },
+            {
+              "end": 32,
+              "id": "1896313785989623808",
+              "start": 21,
+              "username": "sylvii1932"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126364237979382247",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126041825681260893",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @honglian7774077: @sylvii1932 怪不得希特勒是自杀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1643249367263105026",
+        "conversation_id": "2125714084653895964",
+        "created_at": "2026-11-26T19:54:05.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:54:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126041825681260893"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1896313785989623808",
+              "start": 0,
+              "username": "sylvii1932"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126041825681260893",
+        "in_reply_to_user_id": "1896313785989623808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 69895,
+          "like_count": 1648,
+          "quote_count": 9,
+          "reply_count": 43,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125714084653895964",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sylvii1932 怪不得希特勒是自杀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2126364237979382247",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7856,
+          "following_count": 707,
+          "like_count": 28244,
+          "listed_count": 20,
+          "media_count": 1328,
+          "tweet_count": 18962
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-04T13:49:28.000Z",
+        "description": "嗯，嘛，啊，不要再给我推送淫梦了",
+        "id": "1643249367263105026",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126198049328468159",
+        "name": "honglian",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1643249630535352320/I_c5n3P8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 47,
+          "like_count": 126,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 476
+        },
+        "url": "",
+        "username": "honglian7774077",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-02T21:37:01.000Z",
+        "description": "Zawodowy egzorcysta kotów ૮꒰ྀི˶• ༝ •˶ ྀི꒱ა",
+        "id": "1896313785989623808",
+        "is_identity_verified": false,
+        "location": "she/her",
+        "most_recent_tweet_id": "2126264527234719777",
+        "name": "Sylvii",
+        "pinned_tweet_id": "2065510769442046232",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1896313785989623808/1792938918",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079276450247573504/YzNxywf7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1541,
+          "following_count": 212,
+          "like_count": 8375,
+          "listed_count": 1,
+          "media_count": 67,
+          "tweet_count": 742
+        },
+        "url": "",
+        "username": "sylvii1932",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

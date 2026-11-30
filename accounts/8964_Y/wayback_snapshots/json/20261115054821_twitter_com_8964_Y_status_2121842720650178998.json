@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2121821242923921669",
+    "created_at": "2026-11-15T05:48:21.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T06:48:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121842720650178998"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2089890624392536064",
+          "start": 0,
+          "username": "friedricew2hvr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121842720650178998",
+    "in_reply_to_user_id": "2089890624392536064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121821242923921669",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@friedricew2hvr 好看还有墨索里尼"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1576,
+        "media_key": "3_2121821191958925312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXI5IdebkAAjZzf.jpg",
+        "width": 1861
+      },
+      {
+        "height": 736,
+        "media_key": "3_2121821202469847040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXI5JEobgAAWWH-.jpg",
+        "width": 1276
+      },
+      {
+        "height": 1788,
+        "media_key": "3_2121821214389981185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXI5JxCaUAEBF3Z.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1802,
+        "media_key": "3_2121821228793319426",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXI5Kmsb0AIoLNy.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2121821242923921669",
+        "created_at": "2026-11-15T05:48:21.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T06:48:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121842720650178998"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2089890624392536064",
+              "start": 0,
+              "username": "friedricew2hvr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121842720650178998",
+        "in_reply_to_user_id": "2089890624392536064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121821242923921669",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@friedricew2hvr 好看还有墨索里尼"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121821191958925312",
+            "3_2121821202469847040",
+            "3_2121821214389981185",
+            "3_2121821228793319426"
+          ]
+        },
+        "author_id": "2089890624392536064",
+        "conversation_id": "2121821242923921669",
+        "created_at": "2026-11-15T04:23:00.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:23:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121821242923921669"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8kchjKTj5f",
+              "end": 37,
+              "expanded_url": "https://x.com/friedricew2hvr/status/2121821242923921669/photo/1",
+              "media_key": "3_2121821191958925312",
+              "start": 14,
+              "url": "https://t.co/8kchjKTj5f"
+            },
+            {
+              "display_url": "pic.x.com/8kchjKTj5f",
+              "end": 37,
+              "expanded_url": "https://x.com/friedricew2hvr/status/2121821242923921669/photo/2",
+              "media_key": "3_2121821202469847040",
+              "start": 14,
+              "url": "https://t.co/8kchjKTj5f"
+            },
+            {
+              "display_url": "pic.x.com/8kchjKTj5f",
+              "end": 37,
+              "expanded_url": "https://x.com/friedricew2hvr/status/2121821242923921669/photo/3",
+              "media_key": "3_2121821214389981185",
+              "start": 14,
+              "url": "https://t.co/8kchjKTj5f"
+            },
+            {
+              "display_url": "pic.x.com/8kchjKTj5f",
+              "end": 37,
+              "expanded_url": "https://x.com/friedricew2hvr/status/2121821242923921669/photo/4",
+              "media_key": "3_2121821228793319426",
+              "start": 14,
+              "url": "https://t.co/8kchjKTj5f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121821242923921669",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121821191958925312"
+          },
+          {
+            "media_key": "3_2121821202469847040"
+          },
+          {
+            "media_key": "3_2121821214389981185"
+          },
+          {
+            "media_key": "3_2121821228793319426"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 880,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我必须打码了周围有人被晶了 https://t.co/8kchjKTj5f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2121842720650178998",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7690,
+          "following_count": 716,
+          "like_count": 27739,
+          "listed_count": 20,
+          "media_count": 1307,
+          "tweet_count": 18603
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T01:43:14.000Z",
+        "description": "中华人民共和国前主席，留言区https://t.co/y8W7UG2CHS，欢迎在此留言。唯一一个会cos会做饭的语C，联系方式随意",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "3words.ngl.link/yueshi86156",
+                "end": 37,
+                "expanded_url": "https://3words.ngl.link/yueshi86156",
+                "start": 14,
+                "url": "https://t.co/y8W7UG2CHS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cpc.people.com",
+                "end": 23,
+                "expanded_url": "http://cpc.people.com",
+                "start": 0,
+                "url": "https://t.co/4mVn2S6Dzt"
+              }
+            ]
+          }
+        },
+        "id": "2089890624392536064",
+        "is_identity_verified": false,
+        "location": "北京玉泉山养老中心",
+        "most_recent_tweet_id": "2121832526591246376",
+        "name": "胡锦涛",
+        "pinned_tweet_id": "2121488334807879803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089890624392536064/1794664202",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121102161287475200/qaA94F8j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1400,
+          "following_count": 435,
+          "like_count": 3800,
+          "listed_count": 2,
+          "media_count": 252,
+          "tweet_count": 1568
+        },
+        "url": "https://t.co/4mVn2S6Dzt",
+        "username": "friedricew2hvr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

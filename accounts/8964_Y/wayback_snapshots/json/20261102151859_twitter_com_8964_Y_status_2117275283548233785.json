@@ -1,0 +1,411 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2117245412247847336",
+    "created_at": "2026-11-02T15:18:59.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T16:18:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117275283548233785"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1235853065091072001",
+          "start": 0,
+          "username": "nullbuilt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117275283548233785",
+    "in_reply_to_user_id": "1235853065091072001",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117245412247847336",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nullbuilt 我的天呐"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15401,
+        "height": 1280,
+        "media_key": "13_2117245268139687936",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117245268139687936/img/rp4MC-FHWz_rrW6F.jpg",
+        "public_metrics": {
+          "view_count": 5
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117245268139687936/vid/avc1/320x568/czMeKJM0H5u5GJFA.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117245268139687936/vid/avc1/480x852/oI4v-ARy88DcE90n.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117245268139687936/vid/avc1/720x1280/vCoBm5m-nR2C6K5t.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117245268139687936/pl/jkqg6yy8GT1RiasS.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 29905,
+        "height": 720,
+        "media_key": "13_2117245268085104640",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117245268085104640/img/zubcKC58bll9vjh0.jpg",
+        "public_metrics": {
+          "view_count": 2
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117245268085104640/vid/avc1/480x270/TSKT99joMnjC_Ge8.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117245268085104640/vid/avc1/640x360/DGVoSmBo62q_H6R8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117245268085104640/vid/avc1/1280x720/tFUfvqEVpuMjDdz-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117245268085104640/pl/GxNbN7HrdYXrd6I2.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 22870,
+        "height": 720,
+        "media_key": "13_2117245268072521728",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117245268072521728/img/QUj2rzAh7WLAnvvZ.jpg",
+        "public_metrics": {
+          "view_count": 2
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117245268072521728/vid/avc1/480x270/SAR-9v3-s7itJhUK.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117245268072521728/vid/avc1/640x360/Oo6NAGf7OP0erMSS.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117245268072521728/vid/avc1/1280x720/kBOTdHHNS6JW4Jxm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117245268072521728/pl/HqNpNZ6NexzMLnPi.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 1572,
+        "media_key": "3_2117245268072484864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWH3WonWUAAkX1u.jpg",
+        "width": 1572
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2117245412247847336",
+        "created_at": "2026-11-02T15:18:59.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:18:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117275283548233785"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1235853065091072001",
+              "start": 0,
+              "username": "nullbuilt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117275283548233785",
+        "in_reply_to_user_id": "1235853065091072001",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117245412247847336",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nullbuilt 我的天呐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117245268139687936",
+            "13_2117245268085104640",
+            "13_2117245268072521728",
+            "3_2117245268072484864"
+          ]
+        },
+        "author_id": "1235853065091072001",
+        "conversation_id": "2117245412247847336",
+        "created_at": "2026-11-02T13:20:17.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T14:20:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117245412247847336"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/diSdIYpkcX",
+              "end": 23,
+              "expanded_url": "https://x.com/nullbuilt/status/2117245412247847336/video/1",
+              "media_key": "13_2117245268139687936",
+              "start": 0,
+              "url": "https://t.co/diSdIYpkcX"
+            },
+            {
+              "display_url": "pic.x.com/diSdIYpkcX",
+              "end": 23,
+              "expanded_url": "https://x.com/nullbuilt/status/2117245412247847336/video/1",
+              "media_key": "13_2117245268085104640",
+              "start": 0,
+              "url": "https://t.co/diSdIYpkcX"
+            },
+            {
+              "display_url": "pic.x.com/diSdIYpkcX",
+              "end": 23,
+              "expanded_url": "https://x.com/nullbuilt/status/2117245412247847336/video/1",
+              "media_key": "13_2117245268072521728",
+              "start": 0,
+              "url": "https://t.co/diSdIYpkcX"
+            },
+            {
+              "display_url": "pic.x.com/diSdIYpkcX",
+              "end": 23,
+              "expanded_url": "https://x.com/nullbuilt/status/2117245412247847336/video/1",
+              "media_key": "3_2117245268072484864",
+              "start": 0,
+              "url": "https://t.co/diSdIYpkcX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117245412247847336",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2117245268139687936"
+          },
+          {
+            "media_key": "13_2117245268085104640"
+          },
+          {
+            "media_key": "13_2117245268072521728"
+          },
+          {
+            "media_key": "3_2117245268072484864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/diSdIYpkcX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2117275283548233785",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793052183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7524,
+          "following_count": 721,
+          "like_count": 27275,
+          "listed_count": 20,
+          "media_count": 1284,
+          "tweet_count": 18277
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-06T09:03:43.000Z",
+        "description": "⚙️76 📷\n🚹👽♐️ \n🔞\n🩸 O+",
+        "id": "1235853065091072001",
+        "is_identity_verified": false,
+        "location": "the bog",
+        "most_recent_tweet_id": "2117260440262598813",
+        "name": "Null One",
+        "pinned_tweet_id": "2103494073617146323",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1235853065091072001/1583562078",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1742723927061745664/rbrDwfYf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 1793,
+          "like_count": 36983,
+          "listed_count": 0,
+          "media_count": 975,
+          "tweet_count": 1045
+        },
+        "url": "",
+        "username": "nullbuilt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

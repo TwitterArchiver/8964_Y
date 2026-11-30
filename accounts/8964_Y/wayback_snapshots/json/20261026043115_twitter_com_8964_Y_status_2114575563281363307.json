@@ -1,0 +1,413 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2114528057541246981",
+    "created_at": "2026-10-26T04:31:15.000Z",
+    "display_text_range": [
+      30,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T05:31:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114575563281363307"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1689496186233802753",
+          "start": 0,
+          "username": "Texan_Charthoid"
+        },
+        {
+          "end": 29,
+          "id": "1908405481070034944",
+          "start": 17,
+          "username": "Fortune1849"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114575563281363307",
+    "in_reply_to_user_id": "1689496186233802753",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114563361434145104",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Texan_Charthoid @Fortune1849 等到他变得有钱，还有身上不那么臭了的时候，他才配当我的追求者，知道吗a"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2114528057541246981",
+        "created_at": "2026-10-26T04:31:15.000Z",
+        "display_text_range": [
+          30,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T05:31:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114575563281363307"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1689496186233802753",
+              "start": 0,
+              "username": "Texan_Charthoid"
+            },
+            {
+              "end": 29,
+              "id": "1908405481070034944",
+              "start": 17,
+              "username": "Fortune1849"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114575563281363307",
+        "in_reply_to_user_id": "1689496186233802753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114563361434145104",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Texan_Charthoid @Fortune1849 等到他变得有钱，还有身上不那么臭了的时候，他才配当我的追求者，知道吗a"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1689496186233802753",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Beauty",
+              "id": "850395585941086209",
+              "name": "Beauty"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Behavior around beauty",
+              "id": "1006275796472815619",
+              "name": "Behavior around beauty"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1400874108556955657",
+              "name": "Eye makeup"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Beauty",
+              "id": "850395585941086209",
+              "name": "Beauty"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Make-up and Cosmetics",
+              "id": "855442035314089988",
+              "name": "Makeup"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1400874108556955657",
+              "name": "Eye makeup"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "id": "1400874108556955657",
+              "name": "Eye makeup"
+            }
+          }
+        ],
+        "conversation_id": "2114528057541246981",
+        "created_at": "2026-10-26T03:42:46.000Z",
+        "display_text_range": [
+          21,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T04:42:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114563361434145104"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1908405481070034944",
+              "start": 0,
+              "username": "Fortune1849"
+            },
+            {
+              "end": 20,
+              "id": "1732356232290222080",
+              "start": 13,
+              "username": "8964_Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114563361434145104",
+        "in_reply_to_user_id": "1908405481070034944",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 65,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114563145532584068",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fortune1849 @8964_Y Only if she stops wearing the ugly ass eye makeup"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2114575563281363307",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1788326871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7175,
+          "following_count": 712,
+          "like_count": 26975,
+          "listed_count": 20,
+          "media_count": 1276,
+          "tweet_count": 17999
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-10T04:37:40.000Z",
+        "description": "Hello my name is Charthoid I like anime and video games and I've been sober for 21 years.\n@charthoid6's twin brother",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 90,
+                "username": "charthoid6"
+              }
+            ]
+          }
+        },
+        "id": "1689496186233802753",
+        "is_identity_verified": false,
+        "location": "Confederate States of America",
+        "most_recent_tweet_id": "2114574243614613692",
+        "name": "Charthoid²",
+        "pinned_tweet_id": "2105719039519502523",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689496186233802753/1789096670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114556332451774464/IHDsRJfJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 196,
+          "like_count": 18181,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 1034
+        },
+        "url": "",
+        "username": "Texan_Charthoid",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T06:25:11.000Z",
+        "description": "",
+        "id": "1908405481070034944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114564773543366827",
+        "name": "Lowfortune",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1912335340813066240/PpsAOMNZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 1753,
+          "like_count": 114868,
+          "listed_count": 0,
+          "media_count": 343,
+          "tweet_count": 5990
+        },
+        "url": "",
+        "username": "Fortune1849",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

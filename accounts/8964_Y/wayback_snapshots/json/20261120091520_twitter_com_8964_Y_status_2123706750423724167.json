@@ -1,0 +1,616 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123108832800915456"
+      ],
+      "media_source_tweet_id": [
+        "2123108899788111927"
+      ]
+    },
+    "author_id": "1732356232290222080",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1296453350263676931",
+          "name": "Escape from Tarkov"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1296453350263676931",
+          "name": "Escape from Tarkov"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491898017464549376",
+          "name": "Multiplayer games"
+        }
+      }
+    ],
+    "conversation_id": "2123706750423724167",
+    "created_at": "2026-11-20T09:15:20.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T10:15:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123706750423724167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1637609765684617220",
+          "start": 3,
+          "username": "GRUTTS_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Z1wAVRNEKB",
+          "end": 63,
+          "expanded_url": "https://x.com/GRUTTS_/status/2123108899788111927/photo/1",
+          "media_key": "3_2123108832800915456",
+          "start": 40,
+          "url": "https://t.co/Z1wAVRNEKB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123706750423724167",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2123108832800915456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 369
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123108899788111927",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GRUTTS_: Assorted Tarkov Art (2024) https://t.co/Z1wAVRNEKB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 821,
+        "media_key": "3_2123108832800915456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbMPBaXwAAe0XH.jpg",
+        "width": 634
+      },
+      {
+        "height": 743,
+        "media_key": "3_2123108856427323393",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbMQZbWIAEGzss.jpg",
+        "width": 1360
+      },
+      {
+        "height": 811,
+        "media_key": "3_2123108863935131648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbMQ1ZWMAA2uQ7.jpg",
+        "width": 1343
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123108832800915456"
+          ],
+          "media_source_tweet_id": [
+            "2123108899788111927"
+          ]
+        },
+        "author_id": "1732356232290222080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1296453350263676931",
+              "name": "Escape from Tarkov"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296453350263676931",
+              "name": "Escape from Tarkov"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          }
+        ],
+        "conversation_id": "2123706750423724167",
+        "created_at": "2026-11-20T09:15:20.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T10:15:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123706750423724167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1637609765684617220",
+              "start": 3,
+              "username": "GRUTTS_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z1wAVRNEKB",
+              "end": 63,
+              "expanded_url": "https://x.com/GRUTTS_/status/2123108899788111927/photo/1",
+              "media_key": "3_2123108832800915456",
+              "start": 40,
+              "url": "https://t.co/Z1wAVRNEKB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123706750423724167",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2123108832800915456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 369
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123108899788111927",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GRUTTS_: Assorted Tarkov Art (2024) https://t.co/Z1wAVRNEKB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123108832800915456",
+            "3_2123108856427323393",
+            "3_2123108863935131648"
+          ]
+        },
+        "author_id": "1637609765684617220",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1296453350263676931",
+              "name": "Escape from Tarkov"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296453350263676931",
+              "name": "Escape from Tarkov"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          }
+        ],
+        "conversation_id": "2123108899788111927",
+        "created_at": "2026-11-18T17:39:41.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:39:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123108899788111927"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z1wAVRNEKB",
+              "end": 50,
+              "expanded_url": "https://x.com/GRUTTS_/status/2123108899788111927/photo/1",
+              "media_key": "3_2123108832800915456",
+              "start": 27,
+              "url": "https://t.co/Z1wAVRNEKB"
+            },
+            {
+              "display_url": "pic.x.com/Z1wAVRNEKB",
+              "end": 50,
+              "expanded_url": "https://x.com/GRUTTS_/status/2123108899788111927/photo/2",
+              "media_key": "3_2123108856427323393",
+              "start": 27,
+              "url": "https://t.co/Z1wAVRNEKB"
+            },
+            {
+              "display_url": "pic.x.com/Z1wAVRNEKB",
+              "end": 50,
+              "expanded_url": "https://x.com/GRUTTS_/status/2123108899788111927/photo/3",
+              "media_key": "3_2123108863935131648",
+              "start": 27,
+              "url": "https://t.co/Z1wAVRNEKB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123108899788111927",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2123108832800915456"
+          },
+          {
+            "media_key": "3_2123108856427323393"
+          },
+          {
+            "media_key": "3_2123108863935131648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 933,
+          "impression_count": 35337,
+          "like_count": 4396,
+          "quote_count": 2,
+          "reply_count": 12,
+          "retweet_count": 369
+        },
+        "reply_settings": "everyone",
+        "text": "Assorted Tarkov Art (2024) https://t.co/Z1wAVRNEKB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2123706750423724167",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7826,
+          "following_count": 711,
+          "like_count": 27990,
+          "listed_count": 20,
+          "media_count": 1312,
+          "tweet_count": 18795
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-20T00:19:39.000Z",
+        "description": "High Speed Low Drag",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "patreon.com/bearacuda",
+                "end": 23,
+                "expanded_url": "https://www.patreon.com/bearacuda",
+                "start": 0,
+                "url": "https://t.co/vOI53fm2Lo"
+              }
+            ]
+          }
+        },
+        "id": "1637609765684617220",
+        "is_identity_verified": false,
+        "location": "mech erotica 18+ PFP BOX",
+        "most_recent_tweet_id": "2123189805949551045",
+        "name": "GRUTTS",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1637609765684617220/1770359810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098543754009280522/-npkKDJ9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65145,
+          "following_count": 400,
+          "like_count": 89165,
+          "listed_count": 244,
+          "media_count": 711,
+          "tweet_count": 2093
+        },
+        "url": "https://t.co/vOI53fm2Lo",
+        "username": "GRUTTS_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

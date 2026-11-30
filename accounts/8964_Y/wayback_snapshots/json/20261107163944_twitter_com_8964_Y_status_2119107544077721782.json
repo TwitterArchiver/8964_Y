@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2119107544077721782",
+    "created_at": "2026-11-07T16:39:44.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T17:39:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119107544077721782"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1954229359",
+          "start": 3,
+          "username": "rorochan_1999"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119107544077721782",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 69
+    },
+    "referenced_tweets": [
+      {
+        "id": "400975419970576385",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rorochan_1999: 今の話でなんで笑ってるのっっっっって\nしゃーーねーーだろーーー"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2119107544077721782",
+        "created_at": "2026-11-07T16:39:44.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T17:39:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119107544077721782"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1954229359",
+              "start": 3,
+              "username": "rorochan_1999"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119107544077721782",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 69
+        },
+        "referenced_tweets": [
+          {
+            "id": "400975419970576385",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rorochan_1999: 今の話でなんで笑ってるのっっっっって\nしゃーーねーーだろーーー"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954229359",
+        "conversation_id": "400975419970576385",
+        "created_at": "2013-11-14T13:16:04.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2013-11-14T13:46:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "400975419970576385"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "400975419970576385",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 0,
+          "like_count": 1256,
+          "quote_count": 7,
+          "reply_count": 29,
+          "retweet_count": 69
+        },
+        "reply_settings": "everyone",
+        "text": "今の話でなんで笑ってるのっっっっって\nしゃーーねーーだろーーー"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2119107544077721782",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7528,
+          "following_count": 718,
+          "like_count": 27420,
+          "listed_count": 20,
+          "media_count": 1286,
+          "tweet_count": 18413
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-10-11T13:32:21.000Z",
+        "description": "初めましてろろちゃんですツイッター始めましたツイキャス始めました \n\nhttp://t.co/vfEC6UJggK\n\n\nhttp://t.co/IWIOjthe7V",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "live.fc2.com/84660873",
+                "end": 57,
+                "expanded_url": "http://live.fc2.com/84660873",
+                "start": 35,
+                "url": "http://t.co/vfEC6UJggK"
+              },
+              {
+                "display_url": "com.nicovideo.jp/community/co21…",
+                "end": 82,
+                "expanded_url": "http://com.nicovideo.jp/community/co2194150?zeromypage_nicorepo",
+                "start": 60,
+                "url": "http://t.co/IWIOjthe7V"
+              }
+            ]
+          }
+        },
+        "id": "1954229359",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "404160336682418176",
+        "name": "ろろちゃん@jc3",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954229359/1381500000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/378800000580222332/7a5a27ce8ba4dfe13505a74cdf06cc30_normal.jpeg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50474,
+          "following_count": 1,
+          "like_count": 0,
+          "listed_count": 124,
+          "media_count": 1,
+          "tweet_count": 514
+        },
+        "url": "",
+        "username": "rorochan_1999",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122673410534957056",
+        "3_2122673410513969152"
+      ]
+    },
+    "author_id": "1732356232290222080",
+    "conversation_id": "2122673277525205475",
+    "created_at": "2026-11-17T12:49:15.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T13:49:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122673419846320560"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/5LhIPX1wWh",
+          "end": 55,
+          "expanded_url": "https://x.com/8964_Y/status/2122673419846320560/photo/1",
+          "media_key": "3_2122673410534957056",
+          "start": 32,
+          "url": "https://t.co/5LhIPX1wWh"
+        },
+        {
+          "display_url": "pic.x.com/5LhIPX1wWh",
+          "end": 55,
+          "expanded_url": "https://x.com/8964_Y/status/2122673419846320560/photo/2",
+          "media_key": "3_2122673410513969152",
+          "start": 32,
+          "url": "https://t.co/5LhIPX1wWh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122673419846320560",
+    "in_reply_to_user_id": "1732356232290222080",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122673410534957056"
+      },
+      {
+        "media_key": "3_2122673410513969152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122673277525205475",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好难看啊好难看啊，这两个哪里像了，看起来那么廉价还要我两百四十 https://t.co/5LhIPX1wWh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 967,
+        "media_key": "3_2122673410534957056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVAOHEaYAAgcy6.jpg",
+        "width": 943
+      },
+      {
+        "height": 1696,
+        "media_key": "3_2122673410513969152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVAOG_aIAAbTxc.jpg",
+        "width": 1120
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122673262652227584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVAFgKbAAAvt8I.jpg",
+        "width": 1194
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122673262673244160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVAFgPbsAA5fq3.jpg",
+        "width": 1184
+      },
+      {
+        "height": 967,
+        "media_key": "3_2122673262673182721",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVAFgPawAEUfMo.jpg",
+        "width": 943
+      },
+      {
+        "height": 1696,
+        "media_key": "3_2122673262656466945",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVAFgLbsAE9MEx.jpg",
+        "width": 1120
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122673410534957056",
+            "3_2122673410513969152"
+          ]
+        },
+        "author_id": "1732356232290222080",
+        "conversation_id": "2122673277525205475",
+        "created_at": "2026-11-17T12:49:15.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:49:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122673419846320560"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5LhIPX1wWh",
+              "end": 55,
+              "expanded_url": "https://x.com/8964_Y/status/2122673419846320560/photo/1",
+              "media_key": "3_2122673410534957056",
+              "start": 32,
+              "url": "https://t.co/5LhIPX1wWh"
+            },
+            {
+              "display_url": "pic.x.com/5LhIPX1wWh",
+              "end": 55,
+              "expanded_url": "https://x.com/8964_Y/status/2122673419846320560/photo/2",
+              "media_key": "3_2122673410513969152",
+              "start": 32,
+              "url": "https://t.co/5LhIPX1wWh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122673419846320560",
+        "in_reply_to_user_id": "1732356232290222080",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122673410534957056"
+          },
+          {
+            "media_key": "3_2122673410513969152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122673277525205475",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好难看啊好难看啊，这两个哪里像了，看起来那么廉价还要我两百四十 https://t.co/5LhIPX1wWh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122673262652227584",
+            "3_2122673262673244160",
+            "3_2122673262673182721",
+            "3_2122673262656466945"
+          ]
+        },
+        "author_id": "1732356232290222080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122673277525205475",
+        "created_at": "2026-11-17T12:48:41.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:48:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122673277525205475"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MQcqS8Z45P",
+              "end": 79,
+              "expanded_url": "https://x.com/8964_Y/status/2122673277525205475/photo/1",
+              "media_key": "3_2122673262652227584",
+              "start": 56,
+              "url": "https://t.co/MQcqS8Z45P"
+            },
+            {
+              "display_url": "pic.x.com/MQcqS8Z45P",
+              "end": 79,
+              "expanded_url": "https://x.com/8964_Y/status/2122673277525205475/photo/2",
+              "media_key": "3_2122673262673244160",
+              "start": 56,
+              "url": "https://t.co/MQcqS8Z45P"
+            },
+            {
+              "display_url": "pic.x.com/MQcqS8Z45P",
+              "end": 79,
+              "expanded_url": "https://x.com/8964_Y/status/2122673277525205475/photo/3",
+              "media_key": "3_2122673262673182721",
+              "start": 56,
+              "url": "https://t.co/MQcqS8Z45P"
+            },
+            {
+              "display_url": "pic.x.com/MQcqS8Z45P",
+              "end": 79,
+              "expanded_url": "https://x.com/8964_Y/status/2122673277525205475/photo/4",
+              "media_key": "3_2122673262656466945",
+              "start": 56,
+              "url": "https://t.co/MQcqS8Z45P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122673277525205475",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122673262652227584"
+          },
+          {
+            "media_key": "3_2122673262673244160"
+          },
+          {
+            "media_key": "3_2122673262673182721"
+          },
+          {
+            "media_key": "3_2122673262656466945"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "妈的我去定制这套姜姜的cos服，那个商家做衣服的时候没给我看色表，自己弄成这种颜色，看到这种头像的人我都力竭了 https://t.co/MQcqS8Z45P"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2122673419846320560",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7753,
+          "following_count": 718,
+          "like_count": 27870,
+          "listed_count": 20,
+          "media_count": 1307,
+          "tweet_count": 18692
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121016925224640512"
+      ],
+      "media_source_tweet_id": [
+        "2121016931990061472"
+      ]
+    },
+    "author_id": "1732356232290222080",
+    "conversation_id": "2121402348841087186",
+    "created_at": "2026-11-14T00:38:28.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T01:38:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121402348841087186"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1275258003743051777",
+          "start": 3,
+          "username": "LRoiLezard"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BBMMUbMrR2",
+          "end": 39,
+          "expanded_url": "https://x.com/LRoiLezard/status/2121016931990061472/video/1",
+          "media_key": "13_2121016925224640512",
+          "start": 16,
+          "url": "https://t.co/BBMMUbMrR2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121402348841087186",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2121016925224640512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121016931990061472",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LRoiLezard: https://t.co/BBMMUbMrR2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1108,
+        "height": 720,
+        "media_key": "13_2121016925224640512",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121016925224640512/img/i6OH8Q6eZQNyectq.jpg",
+        "public_metrics": {
+          "view_count": 1994
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121016925224640512/vid/avc1/320x320/xfzTRS5QLV6aJzxy.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121016925224640512/vid/avc1/540x540/9zZLdGRVsROakA2Q.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121016925224640512/vid/avc1/720x720/oilfjRQQ0divCJh-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121016925224640512/pl/iWpQzzMkwQpSPj33.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121016925224640512"
+          ],
+          "media_source_tweet_id": [
+            "2121016931990061472"
+          ]
+        },
+        "author_id": "1732356232290222080",
+        "conversation_id": "2121402348841087186",
+        "created_at": "2026-11-14T00:38:28.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T01:38:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121402348841087186"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1275258003743051777",
+              "start": 3,
+              "username": "LRoiLezard"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BBMMUbMrR2",
+              "end": 39,
+              "expanded_url": "https://x.com/LRoiLezard/status/2121016931990061472/video/1",
+              "media_key": "13_2121016925224640512",
+              "start": 16,
+              "url": "https://t.co/BBMMUbMrR2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121402348841087186",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121016925224640512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121016931990061472",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LRoiLezard: https://t.co/BBMMUbMrR2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121016925224640512"
+          ]
+        },
+        "author_id": "1275258003743051777",
+        "conversation_id": "2121016931990061472",
+        "created_at": "2026-11-12T23:06:57.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T00:06:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121016931990061472"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BBMMUbMrR2",
+              "end": 23,
+              "expanded_url": "https://x.com/LRoiLezard/status/2121016931990061472/video/1",
+              "media_key": "13_2121016925224640512",
+              "start": 0,
+              "url": "https://t.co/BBMMUbMrR2"
+            },
+            {
+              "display_url": "x.com/VolgarMynla/st…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/VolgarMynla/status/2120270832476008683",
+              "start": 24,
+              "url": "https://t.co/plKpuCmeXp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121016931990061472",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121016925224640512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 10368,
+          "like_count": 546,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120270832476008683",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/BBMMUbMrR2 https://t.co/plKpuCmeXp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2121402348841087186",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7670,
+          "following_count": 713,
+          "like_count": 27676,
+          "listed_count": 20,
+          "media_count": 1298,
+          "tweet_count": 18571
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-23T02:43:03.000Z",
+        "description": "Not to touch the earth\nNot to see the sun\nNothing left to do, but run, run, run",
+        "id": "1275258003743051777",
+        "is_identity_verified": false,
+        "location": "shithole",
+        "most_recent_tweet_id": "2121378871971115297",
+        "name": "Leuchtturm",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1275258003743051777/1792884228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110041017496092673/mpqzdbJX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 203,
+          "like_count": 5765,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 368
+        },
+        "url": "",
+        "username": "LRoiLezard",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

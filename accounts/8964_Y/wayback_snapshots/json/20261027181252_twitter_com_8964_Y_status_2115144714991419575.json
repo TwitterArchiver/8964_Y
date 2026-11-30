@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2115117379273515463",
+    "created_at": "2026-10-27T18:12:52.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T19:12:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115144714991419575"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1018136026693300226",
+          "start": 0,
+          "username": "Gu_Jin_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115144714991419575",
+    "in_reply_to_user_id": "1018136026693300226",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115117379273515463",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Gu_Jin_ 生日快乐a"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2115117379273515463",
+        "created_at": "2026-10-27T18:12:52.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T19:12:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115144714991419575"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1018136026693300226",
+              "start": 0,
+              "username": "Gu_Jin_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115144714991419575",
+        "in_reply_to_user_id": "1018136026693300226",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115117379273515463",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Gu_Jin_ 生日快乐a"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1018136026693300226",
+        "conversation_id": "2115117379273515463",
+        "created_at": "2026-10-27T16:24:14.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:24:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115117379273515463"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115117379273515463",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 181,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "祝我生日快乐好吗各位素未谋面的网友们🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2115144714991419575",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793052183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7512,
+          "following_count": 721,
+          "like_count": 27100,
+          "listed_count": 20,
+          "media_count": 1280,
+          "tweet_count": 18115
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-14T14:11:59.000Z",
+        "description": "♂丨2001.10.28丨♏丨摄影师丨PCgame丨DJ学习中丨钓鱼🎣丨游戏时间：19:00-1:00丨🎮：ARC Raiders丨Hunt:Showdown丨Escape from Tarkov",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@guj1nnnnn?si=…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@guj1nnnnn?si=OVCD8zSMJVXD2Paf",
+                "start": 0,
+                "url": "https://t.co/VDkXLFTwSs"
+              }
+            ]
+          }
+        },
+        "id": "1018136026693300226",
+        "is_identity_verified": false,
+        "location": "南京桥洞底（现在在苏州）",
+        "most_recent_tweet_id": "2115143503990964463",
+        "name": "小石碎胸口",
+        "pinned_tweet_id": "2064622571585417357",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1018136026693300226/1755769433",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958464775329050624/RanArZBQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 347,
+          "following_count": 3488,
+          "like_count": 3316,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 1758
+        },
+        "url": "https://t.co/VDkXLFTwSs",
+        "username": "Gu_Jin_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

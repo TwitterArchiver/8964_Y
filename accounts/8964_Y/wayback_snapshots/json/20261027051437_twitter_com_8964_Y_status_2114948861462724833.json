@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2084549105351872944",
+    "created_at": "2026-10-27T05:14:37.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T06:14:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114948861462724833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2058178951416274945",
+          "start": 0,
+          "username": "hujintao1221"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114948861462724833",
+    "in_reply_to_user_id": "2058178951416274945",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2084549105351872944",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hujintao1221 羡慕小孩"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5985,
+        "height": 820,
+        "media_key": "13_2084548873088126976",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2084548873088126976/img/Kkj7wfArSUA1B6C5.jpg",
+        "public_metrics": {
+          "view_count": 198498
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2084548873088126976/vid/avc1/528x360/5Ddd8j8fc9ryo4b5.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2084548873088126976/vid/avc1/1058x720/m7Ljto-GQZijj1xo.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2084548873088126976/vid/avc1/1206x820/xQU7StXaZaUnARFN.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2084548873088126976/pl/8P6IwFQidA1Dnz5a.m3u8"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2084548873088126976/vid/avc1/396x270/o3oiKsjd3P3wq8GR.mp4"
+          }
+        ],
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2084549105351872944",
+        "created_at": "2026-10-27T05:14:37.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T06:14:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114948861462724833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2058178951416274945",
+              "start": 0,
+              "username": "hujintao1221"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114948861462724833",
+        "in_reply_to_user_id": "2058178951416274945",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2084549105351872944",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hujintao1221 羡慕小孩"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2084548873088126976"
+          ]
+        },
+        "author_id": "2058178951416274945",
+        "conversation_id": "2084549105351872944",
+        "created_at": "2026-08-04T07:56:50.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-04T08:56:02.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2084548902683033603",
+          "2084549105351872944"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 30,
+              "tag": "邓小平"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/h8l3sK7kPr",
+              "end": 58,
+              "expanded_url": "https://x.com/WhoJeanTow/status/2084549105351872944/video/1",
+              "media_key": "13_2084548873088126976",
+              "start": 35,
+              "url": "https://t.co/h8l3sK7kPr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2084549105351872944",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2084548873088126976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 470,
+          "impression_count": 399986,
+          "like_count": 1306,
+          "quote_count": 16,
+          "reply_count": 74,
+          "retweet_count": 79
+        },
+        "reply_settings": "everyone",
+        "text": "这还是墙内抖音发的🤦小孩玩邓小平玉足，笑死我了怎么什么都发\n#邓小平 https://t.co/h8l3sK7kPr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2114948861462724833",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793052183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7502,
+          "following_count": 717,
+          "like_count": 27065,
+          "listed_count": 20,
+          "media_count": 1282,
+          "tweet_count": 18077
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-23T13:31:56.000Z",
+        "description": "桃汁生产工厂果农，鲜榨桃汁，没小号。禁止在我的评论区里面提you know who",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "wanda.cn",
+                "end": 23,
+                "expanded_url": "http://www.wanda.cn",
+                "start": 0,
+                "url": "https://t.co/0rNQmIuv0l"
+              }
+            ]
+          }
+        },
+        "id": "2058178951416274945",
+        "is_identity_verified": false,
+        "location": "万达广场",
+        "most_recent_tweet_id": "2114653713356968047",
+        "name": "我在万达广场弹湖景桃",
+        "pinned_tweet_id": "2097261986958762225",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058178951416274945/1788778411",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103742368646344704/K0kBtxph_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4050,
+          "following_count": 184,
+          "like_count": 4179,
+          "listed_count": 2,
+          "media_count": 131,
+          "tweet_count": 727
+        },
+        "url": "https://t.co/0rNQmIuv0l",
+        "username": "hujintao1221",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

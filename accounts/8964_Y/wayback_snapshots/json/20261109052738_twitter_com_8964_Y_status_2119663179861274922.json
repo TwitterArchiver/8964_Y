@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "1898785682023387206",
+    "created_at": "2026-11-09T05:27:38.000Z",
+    "display_text_range": [
+      25,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T06:27:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119663179861274922"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1612769223612461057",
+          "start": 0,
+          "username": "onjeva"
+        },
+        {
+          "end": 24,
+          "id": "1851847025308110849",
+          "start": 8,
+          "username": "shinamifujihara"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119663179861274922",
+    "in_reply_to_user_id": "1612769223612461057",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119661108973961229",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@onjeva @shinamifujihara 脑残"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "1898785682023387206",
+        "created_at": "2026-11-09T05:27:38.000Z",
+        "display_text_range": [
+          25,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:27:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119663179861274922"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1612769223612461057",
+              "start": 0,
+              "username": "onjeva"
+            },
+            {
+              "end": 24,
+              "id": "1851847025308110849",
+              "start": 8,
+              "username": "shinamifujihara"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119663179861274922",
+        "in_reply_to_user_id": "1612769223612461057",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119661108973961229",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@onjeva @shinamifujihara 脑残"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1612769223612461057",
+        "conversation_id": "1898785682023387206",
+        "created_at": "2026-11-09T05:19:24.000Z",
+        "display_text_range": [
+          25,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:19:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119661108973961229"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1851847025308110849",
+              "start": 0,
+              "username": "shinamifujihara"
+            },
+            {
+              "end": 24,
+              "id": "1732356232290222080",
+              "start": 17,
+              "username": "8964_Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119661108973961229",
+        "in_reply_to_user_id": "1851847025308110849",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1898944295996211535",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@shinamifujihara @8964_Y 台巴子闹麻"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2119663179861274922",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7633,
+          "following_count": 713,
+          "like_count": 27498,
+          "listed_count": 20,
+          "media_count": 1291,
+          "tweet_count": 18475
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-10T11:12:45.000Z",
+        "description": "我不知道。",
+        "id": "1612769223612461057",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119661108973961229",
+        "name": "花滓qwq",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056939184456339456/pGooJsOu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78,
+          "following_count": 154,
+          "like_count": 3128,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 908
+        },
+        "url": "",
+        "username": "onjeva",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-31T04:42:00.000Z",
+        "description": "美濃関医科大学榮譽畢業生，現防疫給水特別遊撃隊隊長，專治各種疑難雜症\n主業：斬蜘蛛，斬彩虹；專業治療愛支病。\n\n泛亞主義者",
+        "id": "1851847025308110849",
+        "is_identity_verified": false,
+        "location": "美濃関",
+        "most_recent_tweet_id": "2117822747644682516",
+        "name": "藤原詩奈美",
+        "pinned_tweet_id": "1879941492724363736",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1851847025308110849/1730350015",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1851996659988992002/Zr9zyr_e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 190,
+          "following_count": 189,
+          "like_count": 22721,
+          "listed_count": 3,
+          "media_count": 199,
+          "tweet_count": 3102
+        },
+        "url": "",
+        "username": "shinamifujihara",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

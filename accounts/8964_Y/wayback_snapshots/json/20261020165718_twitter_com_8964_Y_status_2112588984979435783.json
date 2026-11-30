@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2112442924638388716",
+    "created_at": "2026-10-20T16:57:18.000Z",
+    "display_text_range": [
+      8,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T17:57:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112588984979435783"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1734123466197196800",
+          "start": 0,
+          "username": "puhule"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112588984979435783",
+    "in_reply_to_user_id": "1734123466197196800",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112442924638388716",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@puhule 好看"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1199,
+        "media_key": "3_2112442762507526144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDngBObIAAr1Ir.jpg",
+        "width": 1201
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2112442849606381568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDnlFsaMAA4Mi3.jpg",
+        "width": 1202
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2112442891100676096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDnngRa4AAzoXw.jpg",
+        "width": 1202
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2112442924638388716",
+        "created_at": "2026-10-20T16:57:18.000Z",
+        "display_text_range": [
+          8,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T17:57:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112588984979435783"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1734123466197196800",
+              "start": 0,
+              "username": "puhule"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112588984979435783",
+        "in_reply_to_user_id": "1734123466197196800",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112442924638388716",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@puhule 好看"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112442762507526144",
+            "3_2112442849606381568",
+            "3_2112442891100676096"
+          ]
+        },
+        "author_id": "1734123466197196800",
+        "conversation_id": "2112442924638388716",
+        "created_at": "2026-10-20T07:16:55.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:16:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112442924638388716"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/afRxvbTiry",
+              "end": 38,
+              "expanded_url": "https://x.com/puhule/status/2112442924638388716/photo/1",
+              "media_key": "3_2112442762507526144",
+              "start": 15,
+              "url": "https://t.co/afRxvbTiry"
+            },
+            {
+              "display_url": "pic.x.com/afRxvbTiry",
+              "end": 38,
+              "expanded_url": "https://x.com/puhule/status/2112442924638388716/photo/1",
+              "media_key": "3_2112442849606381568",
+              "start": 15,
+              "url": "https://t.co/afRxvbTiry"
+            },
+            {
+              "display_url": "pic.x.com/afRxvbTiry",
+              "end": 38,
+              "expanded_url": "https://x.com/puhule/status/2112442924638388716/photo/1",
+              "media_key": "3_2112442891100676096",
+              "start": 15,
+              "url": "https://t.co/afRxvbTiry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112442924638388716",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112442762507526144"
+          },
+          {
+            "media_key": "3_2112442849606381568"
+          },
+          {
+            "media_key": "3_2112442891100676096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 8755,
+          "like_count": 189,
+          "quote_count": 1,
+          "reply_count": 14,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "很容易被当成疯子的人物贴膜： https://t.co/afRxvbTiry"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2112588984979435783",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1788326871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7031,
+          "following_count": 716,
+          "like_count": 26929,
+          "listed_count": 20,
+          "media_count": 1269,
+          "tweet_count": 17910
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-11T08:10:36.000Z",
+        "description": "大号找不到了，已秽土转生。\nFF14/明日方舟/yysls/🕰️\n成分很杂什么都吃。🕰️博爱，对35更有好感。不见证不骂人只单纯经营自己的呆萌冲浪生活。图片稿都是约稿请注意",
+        "id": "1734123466197196800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112576009619013782",
+        "name": "而你却爱着一只奶蛙",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1734123466197196800/1791505887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108357580343177217/fTr90PlZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 142,
+          "like_count": 3335,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 191
+        },
+        "url": "",
+        "username": "puhule",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

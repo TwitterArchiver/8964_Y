@@ -1,0 +1,523 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2125266646126444879",
+    "created_at": "2026-11-24T16:33:48.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T17:33:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125266646126444879"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1805919469807763456",
+          "start": 3,
+          "username": "Kuso_Gero_Yaro_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125266646126444879",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125141249816723967",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kuso_Gero_Yaro_: 【依頼募集】\n\nお金がほしいのでDMでイラストの依頼を募集します。\n\nオリジナルイラストで描いているような厚塗り暗めの絵柄で描きます。\n\n･¥3000\n･ご依頼者様のオリジナルキャラクターのみ受け付けます。\n･背景あり1枚絵\n･修正なし…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1378,
+        "media_key": "3_2125140951794589697",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4Eb6laIAE_0d-.jpg",
+        "width": 2039
+      },
+      {
+        "height": 2767,
+        "media_key": "3_2125140989945974784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4EeItaEAAYSse.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1929,
+        "media_key": "3_2125141073081352192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4Ei-abQAA0cnO.jpg",
+        "width": 2855
+      },
+      {
+        "height": 2039,
+        "media_key": "3_2125141114311344128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ElYAbAAAE6WB.jpg",
+        "width": 1378
+      },
+      {
+        "height": 4080,
+        "media_key": "3_2125141150243971072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4End3bYAADmP-.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2125266646126444879",
+        "created_at": "2026-11-24T16:33:48.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:33:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125266646126444879"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1805919469807763456",
+              "start": 3,
+              "username": "Kuso_Gero_Yaro_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125266646126444879",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125141249816723967",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kuso_Gero_Yaro_: 【依頼募集】\n\nお金がほしいのでDMでイラストの依頼を募集します。\n\nオリジナルイラストで描いているような厚塗り暗めの絵柄で描きます。\n\n･¥3000\n･ご依頼者様のオリジナルキャラクターのみ受け付けます。\n･背景あり1枚絵\n･修正なし…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125140951794589697",
+            "3_2125140989945974784",
+            "3_2125141073081352192",
+            "3_2125141114311344128",
+            "3_2125141150243971072"
+          ]
+        },
+        "author_id": "1805919469807763456",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2125141249816723967",
+        "created_at": "2026-11-24T08:15:31.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:15:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125141249816723967"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 150,
+              "start": 145,
+              "tag": "有償依頼"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/p0EJt4wJ4l",
+              "end": 174,
+              "expanded_url": "https://x.com/Kuso_Gero_Yaro_/status/2125141249816723967/photo/1",
+              "media_key": "3_2125140951794589697",
+              "start": 151,
+              "url": "https://t.co/p0EJt4wJ4l"
+            },
+            {
+              "display_url": "pic.x.com/p0EJt4wJ4l",
+              "end": 174,
+              "expanded_url": "https://x.com/Kuso_Gero_Yaro_/status/2125141249816723967/photo/2",
+              "media_key": "3_2125140989945974784",
+              "start": 151,
+              "url": "https://t.co/p0EJt4wJ4l"
+            },
+            {
+              "display_url": "pic.x.com/p0EJt4wJ4l",
+              "end": 174,
+              "expanded_url": "https://x.com/Kuso_Gero_Yaro_/status/2125141249816723967/photo/3",
+              "media_key": "3_2125141073081352192",
+              "start": 151,
+              "url": "https://t.co/p0EJt4wJ4l"
+            },
+            {
+              "display_url": "pic.x.com/p0EJt4wJ4l",
+              "end": 174,
+              "expanded_url": "https://x.com/Kuso_Gero_Yaro_/status/2125141249816723967/photo/4",
+              "media_key": "3_2125141114311344128",
+              "start": 151,
+              "url": "https://t.co/p0EJt4wJ4l"
+            },
+            {
+              "display_url": "pic.x.com/p0EJt4wJ4l",
+              "end": 174,
+              "expanded_url": "https://x.com/Kuso_Gero_Yaro_/status/2125141249816723967/photo/5",
+              "media_key": "3_2125141150243971072",
+              "start": 151,
+              "url": "https://t.co/p0EJt4wJ4l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125141249816723967",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125140951794589697"
+          },
+          {
+            "media_key": "3_2125140989945974784"
+          },
+          {
+            "media_key": "3_2125141073081352192"
+          },
+          {
+            "media_key": "3_2125141114311344128"
+          },
+          {
+            "media_key": "3_2125141150243971072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 6598,
+          "like_count": 147,
+          "quote_count": 4,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "【依頼募集】\n\nお金がほしいのでDMでイラストの依頼を募集します。\n\nオリジナルイラストで描いているような厚塗り暗めの絵柄で描きます。\n\n･¥3000\n･ご依頼者様のオリジナルキャラクターのみ受け付けます。\n･背景あり1枚絵\n･修正なし\n･〜1週間ほどで納品\n\nDMお待ちしております。\n\n#有償依頼 https://t.co/p0EJt4wJ4l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2125266646126444879",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7859,
+          "following_count": 713,
+          "like_count": 28123,
+          "listed_count": 20,
+          "media_count": 1326,
+          "tweet_count": 18915
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T11:02:33.000Z",
+        "description": "絵を描いています Skeb募集中￤\nI draw pictures. I'm accepting requests on Skeb.￤",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@Kuso_Gero_Yar…",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@Kuso_Gero_Yaro_",
+                "start": 0,
+                "url": "https://t.co/xpm1O1xtl7"
+              }
+            ]
+          }
+        },
+        "id": "1805919469807763456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125195971911131370",
+        "name": "おものぷりの助",
+        "pinned_tweet_id": "2125141249816723967",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1805919469807763456/1792576513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015145620194091008/WfiM7j8Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2673,
+          "following_count": 156,
+          "like_count": 8511,
+          "listed_count": 9,
+          "media_count": 514,
+          "tweet_count": 2141
+        },
+        "url": "https://t.co/xpm1O1xtl7",
+        "username": "Kuso_Gero_Yaro_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

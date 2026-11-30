@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "conversation_id": "2122561711190274091",
+    "created_at": "2026-11-17T10:50:56.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T11:50:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122643643815317917"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1235853065091072001",
+          "start": 0,
+          "username": "nullbuilt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122643643815317917",
+    "in_reply_to_user_id": "1235853065091072001",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122561711190274091",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nullbuilt 好看"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "drawing for 魔女",
+        "height": 512,
+        "media_key": "3_2122561545846595584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTaeuoXIAAY3Gc.png",
+        "width": 512
+      },
+      {
+        "alt_text": "drawing for 魔女",
+        "height": 512,
+        "media_key": "3_2122561227113021441",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTaMLQWwAEpFmH.png",
+        "width": 512
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "conversation_id": "2122561711190274091",
+        "created_at": "2026-11-17T10:50:56.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:50:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122643643815317917"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1235853065091072001",
+              "start": 0,
+              "username": "nullbuilt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122643643815317917",
+        "in_reply_to_user_id": "1235853065091072001",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122561711190274091",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nullbuilt 好看"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122561545846595584",
+            "3_2122561227113021441"
+          ]
+        },
+        "author_id": "1235853065091072001",
+        "conversation_id": "2122561711190274091",
+        "created_at": "2026-11-17T05:25:21.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T06:25:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122561711190274091"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MdckoN7nkJ",
+              "end": 23,
+              "expanded_url": "https://x.com/nullbuilt/status/2122561711190274091/photo/1",
+              "media_key": "3_2122561545846595584",
+              "start": 0,
+              "url": "https://t.co/MdckoN7nkJ"
+            },
+            {
+              "display_url": "pic.x.com/MdckoN7nkJ",
+              "end": 23,
+              "expanded_url": "https://x.com/nullbuilt/status/2122561711190274091/photo/2",
+              "media_key": "3_2122561227113021441",
+              "start": 0,
+              "url": "https://t.co/MdckoN7nkJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122561711190274091",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "alt_text": "drawing for 魔女",
+            "media_key": "3_2122561545846595584"
+          },
+          {
+            "alt_text": "drawing for 魔女",
+            "media_key": "3_2122561227113021441"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/MdckoN7nkJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2122643643815317917",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7755,
+          "following_count": 718,
+          "like_count": 27861,
+          "listed_count": 20,
+          "media_count": 1304,
+          "tweet_count": 18682
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-06T09:03:43.000Z",
+        "description": "⚙️76 📷\n🚹👽♐️ \n🔞\n🩸 O+",
+        "id": "1235853065091072001",
+        "is_identity_verified": false,
+        "location": "the bog",
+        "most_recent_tweet_id": "2122561711190274091",
+        "name": "Null One",
+        "pinned_tweet_id": "2119947676431069637",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1235853065091072001/1583562078",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1742723927061745664/rbrDwfYf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 1797,
+          "like_count": 40015,
+          "listed_count": 0,
+          "media_count": 1150,
+          "tweet_count": 1224
+        },
+        "url": "",
+        "username": "nullbuilt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

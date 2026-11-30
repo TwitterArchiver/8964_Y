@@ -1,0 +1,472 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115863603270324224",
+        "3_2115863603274506240",
+        "3_2115863604046319616",
+        "3_2115863604037828609"
+      ],
+      "media_source_tweet_id": [
+        "2116049275520192677",
+        "2116049275520192677",
+        "2116049275520192677",
+        "2116049275520192677"
+      ]
+    },
+    "author_id": "1732356232290222080",
+    "conversation_id": "2116198365155479870",
+    "created_at": "2026-10-30T15:59:41.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T16:59:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116198365155479870"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1769078117052854272",
+          "start": 3,
+          "username": "huahuojiang_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nN1FzvBIHd",
+          "end": 56,
+          "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+          "media_key": "3_2115863603270324224",
+          "start": 33,
+          "url": "https://t.co/nN1FzvBIHd"
+        },
+        {
+          "display_url": "pic.x.com/nN1FzvBIHd",
+          "end": 56,
+          "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+          "media_key": "3_2115863603274506240",
+          "start": 33,
+          "url": "https://t.co/nN1FzvBIHd"
+        },
+        {
+          "display_url": "pic.x.com/nN1FzvBIHd",
+          "end": 56,
+          "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+          "media_key": "3_2115863604046319616",
+          "start": 33,
+          "url": "https://t.co/nN1FzvBIHd"
+        },
+        {
+          "display_url": "pic.x.com/nN1FzvBIHd",
+          "end": 56,
+          "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+          "media_key": "3_2115863604037828609",
+          "start": 33,
+          "url": "https://t.co/nN1FzvBIHd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116198365155479870",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115863603270324224"
+      },
+      {
+        "media_key": "3_2115863603274506240"
+      },
+      {
+        "media_key": "3_2115863604046319616"
+      },
+      {
+        "media_key": "3_2115863604037828609"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116049275520192677",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @huahuojiang_: 不是這是你翻譯有問題導致的呀 https://t.co/nN1FzvBIHd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1575,
+        "media_key": "3_2115863603270324224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0OvKIbEAArXfV.jpg",
+        "width": 1440
+      },
+      {
+        "height": 2532,
+        "media_key": "3_2115863603274506240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0OvKJa4AAcVDb.jpg",
+        "width": 1170
+      },
+      {
+        "height": 2532,
+        "media_key": "3_2115863604046319616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0OvNBb0AAp6Mi.jpg",
+        "width": 1170
+      },
+      {
+        "height": 2532,
+        "media_key": "3_2115863604037828609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0OvM_aQAE2ac2.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115863603270324224",
+            "3_2115863603274506240",
+            "3_2115863604046319616",
+            "3_2115863604037828609"
+          ],
+          "media_source_tweet_id": [
+            "2116049275520192677",
+            "2116049275520192677",
+            "2116049275520192677",
+            "2116049275520192677"
+          ]
+        },
+        "author_id": "1732356232290222080",
+        "conversation_id": "2116198365155479870",
+        "created_at": "2026-10-30T15:59:41.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:59:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116198365155479870"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1769078117052854272",
+              "start": 3,
+              "username": "huahuojiang_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nN1FzvBIHd",
+              "end": 56,
+              "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+              "media_key": "3_2115863603270324224",
+              "start": 33,
+              "url": "https://t.co/nN1FzvBIHd"
+            },
+            {
+              "display_url": "pic.x.com/nN1FzvBIHd",
+              "end": 56,
+              "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+              "media_key": "3_2115863603274506240",
+              "start": 33,
+              "url": "https://t.co/nN1FzvBIHd"
+            },
+            {
+              "display_url": "pic.x.com/nN1FzvBIHd",
+              "end": 56,
+              "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+              "media_key": "3_2115863604046319616",
+              "start": 33,
+              "url": "https://t.co/nN1FzvBIHd"
+            },
+            {
+              "display_url": "pic.x.com/nN1FzvBIHd",
+              "end": 56,
+              "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+              "media_key": "3_2115863604037828609",
+              "start": 33,
+              "url": "https://t.co/nN1FzvBIHd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116198365155479870",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115863603270324224"
+          },
+          {
+            "media_key": "3_2115863603274506240"
+          },
+          {
+            "media_key": "3_2115863604046319616"
+          },
+          {
+            "media_key": "3_2115863604037828609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116049275520192677",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @huahuojiang_: 不是這是你翻譯有問題導致的呀 https://t.co/nN1FzvBIHd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115863603270324224",
+            "3_2115863603274506240",
+            "3_2115863604046319616",
+            "3_2115863604037828609"
+          ]
+        },
+        "author_id": "1769078117052854272",
+        "conversation_id": "2116049275520192677",
+        "created_at": "2026-10-30T06:07:16.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T07:07:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116049275520192677"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nN1FzvBIHd",
+              "end": 38,
+              "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+              "media_key": "3_2115863603270324224",
+              "start": 15,
+              "url": "https://t.co/nN1FzvBIHd"
+            },
+            {
+              "display_url": "pic.x.com/nN1FzvBIHd",
+              "end": 38,
+              "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+              "media_key": "3_2115863603274506240",
+              "start": 15,
+              "url": "https://t.co/nN1FzvBIHd"
+            },
+            {
+              "display_url": "pic.x.com/nN1FzvBIHd",
+              "end": 38,
+              "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+              "media_key": "3_2115863604046319616",
+              "start": 15,
+              "url": "https://t.co/nN1FzvBIHd"
+            },
+            {
+              "display_url": "pic.x.com/nN1FzvBIHd",
+              "end": 38,
+              "expanded_url": "https://x.com/huahuojiang_/status/2116049275520192677/photo/1",
+              "media_key": "3_2115863604037828609",
+              "start": 15,
+              "url": "https://t.co/nN1FzvBIHd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116049275520192677",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115863603270324224"
+          },
+          {
+            "media_key": "3_2115863603274506240"
+          },
+          {
+            "media_key": "3_2115863604046319616"
+          },
+          {
+            "media_key": "3_2115863604037828609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 83945,
+          "like_count": 287,
+          "quote_count": 5,
+          "reply_count": 45,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "不是這是你翻譯有問題導致的呀 https://t.co/nN1FzvBIHd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2116198365155479870",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793052183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7521,
+          "following_count": 725,
+          "like_count": 27193,
+          "listed_count": 20,
+          "media_count": 1281,
+          "tweet_count": 18194
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T19:07:54.000Z",
+        "description": "诶嘿～好无聊呀~｜加点东西@这里没有人｜换一个提问箱：https://t.co/0C8gTeJyHd",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/huahuojiang2",
+                "end": 50,
+                "expanded_url": "https://ngl.link/huahuojiang2",
+                "start": 27,
+                "url": "https://t.co/0C8gTeJyHd"
+              }
+            ]
+          }
+        },
+        "id": "1769078117052854272",
+        "is_identity_verified": false,
+        "location": "匹诺康尼",
+        "most_recent_tweet_id": "2116175897653121523",
+        "name": "花火酱～",
+        "pinned_tweet_id": "2114852264301183477",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1769078117052854272/1774973744",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039013777560227840/6M7222YJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7937,
+          "following_count": 3908,
+          "like_count": 106215,
+          "listed_count": 17,
+          "media_count": 10691,
+          "tweet_count": 110558
+        },
+        "url": "",
+        "username": "huahuojiang_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

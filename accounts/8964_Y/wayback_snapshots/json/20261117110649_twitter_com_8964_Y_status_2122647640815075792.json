@@ -1,0 +1,455 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732356232290222080",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+          "id": "1552291412820893697",
+          "name": "Education Business"
+        }
+      }
+    ],
+    "conversation_id": "2122608847470879004",
+    "created_at": "2026-11-17T11:06:49.000Z",
+    "display_text_range": [
+      16,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T12:06:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122647640815075792"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2085439878838505472",
+          "start": 0,
+          "username": "IDontCareGuy12"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/kafukaka3/stat…",
+          "end": 39,
+          "expanded_url": "https://x.com/kafukaka3/status/2122642625576767970?a=v4NyEcBsUpfU6qgC5BA&s=46",
+          "start": 16,
+          "url": "https://t.co/rCAtvtb4wz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122647640815075792",
+    "in_reply_to_user_id": "2085439878838505472",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122642625576767970",
+        "type": "quoted"
+      },
+      {
+        "id": "2122608847470879004",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IDontCareGuy12 https://t.co/rCAtvtb4wz"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732356232290222080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          }
+        ],
+        "conversation_id": "2122608847470879004",
+        "created_at": "2026-11-17T11:06:49.000Z",
+        "display_text_range": [
+          16,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T12:06:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122647640815075792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2085439878838505472",
+              "start": 0,
+              "username": "IDontCareGuy12"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/kafukaka3/stat…",
+              "end": 39,
+              "expanded_url": "https://x.com/kafukaka3/status/2122642625576767970?a=v4NyEcBsUpfU6qgC5BA&s=46",
+              "start": 16,
+              "url": "https://t.co/rCAtvtb4wz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122647640815075792",
+        "in_reply_to_user_id": "2085439878838505472",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122642625576767970",
+            "type": "quoted"
+          },
+          {
+            "id": "2122608847470879004",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IDontCareGuy12 https://t.co/rCAtvtb4wz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085439878838505472",
+        "conversation_id": "2122608847470879004",
+        "created_at": "2026-11-17T08:32:40.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T09:32:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122608847470879004"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xrzqn7hxor9458…",
+              "end": 82,
+              "expanded_url": "https://twitter.com/xrzqn7hxor94581/status/2122236147669811544",
+              "start": 59,
+              "url": "https://t.co/zwTrYmlhM5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122608847470879004",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 971,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122236147669811544",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Bro they’re trying to murder this guy in the comments wth😭 https://t.co/zwTrYmlhM5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098424328887181312",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          }
+        ],
+        "conversation_id": "2122236147669811544",
+        "created_at": "2026-11-17T10:46:53.000Z",
+        "display_text_range": [
+          33,
+          162
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:46:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122642625576767970"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1397753204549599232",
+              "start": 0,
+              "username": "DeoraArMoChroi"
+            },
+            {
+              "end": 32,
+              "id": "1888850319406419969",
+              "start": 16,
+              "username": "xrZqN7HxOr94581"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122642625576767970",
+        "in_reply_to_user_id": "1397753204549599232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122638394165530666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DeoraArMoChroi @xrZqN7HxOr94581 因为这家伙的打扮和发言内容像极了我们在学校当中成天霸凌他人不学无术的小混混，而这种人普遍学习能力差连翻墙去外网都不会，此外能翻墙且有意识看外网内容的中国人普遍都受过一定的教育，看到这种小丑就非常厌恶😂顺便一提，这种货色很喜欢发表伤感句子来寻求关注，非常好笑。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2122647640815075792",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793682255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7755,
+          "following_count": 718,
+          "like_count": 27867,
+          "listed_count": 20,
+          "media_count": 1304,
+          "tweet_count": 18685
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T18:57:21.000Z",
+        "description": "Great Regretful Immortal.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "idontcareguy.straw.page",
+                "end": 23,
+                "expanded_url": "https://idontcareguy.straw.page",
+                "start": 0,
+                "url": "https://t.co/hnkTK3ASBW"
+              }
+            ]
+          }
+        },
+        "id": "2085439878838505472",
+        "is_identity_verified": false,
+        "location": "Hell",
+        "most_recent_tweet_id": "2122647657344803074",
+        "name": "IDontCare",
+        "pinned_tweet_id": "2119846037921964393",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085439878838505472/1786042967",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120291392350224384/4o4nJwVk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1423,
+          "following_count": 7502,
+          "like_count": 56582,
+          "listed_count": 3,
+          "media_count": 650,
+          "tweet_count": 29510
+        },
+        "url": "https://t.co/hnkTK3ASBW",
+        "username": "IDontCareGuy12",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-11T14:53:25.000Z",
+        "description": "",
+        "id": "2098424328887181312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122643387253969094",
+        "name": "kafka",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098424790889754624/fgPcq3d3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 252,
+          "like_count": 19319,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 814
+        },
+        "url": "",
+        "username": "kafukaka3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-27T03:15:16.000Z",
+        "description": "madonna - d’angelo - ayumi - prince\n\nnot very serious",
+        "id": "1397753204549599232",
+        "is_identity_verified": false,
+        "location": "?",
+        "most_recent_tweet_id": "2122638394165530666",
+        "name": "deora",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1397753204549599232/1792893911",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119301366883528704/EEwfmrZG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 70,
+          "like_count": 1639,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 519
+        },
+        "url": "",
+        "username": "DeoraArMoChroi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

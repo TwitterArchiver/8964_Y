@@ -1,0 +1,445 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1741474527224397824"
+      ],
+      "media_source_tweet_id": [
+        "1741474569100427362"
+      ]
+    },
+    "author_id": "1732356232290222080",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for New Years Eve for all years.",
+          "id": "1319305164751163393",
+          "name": "New Years Eve"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for New Years Eve for all years.",
+          "id": "1319305164751163393",
+          "name": "New Years Eve"
+        }
+      }
+    ],
+    "conversation_id": "2116798458422280229",
+    "created_at": "2026-11-01T07:44:15.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T08:44:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116798458422280229"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1119940986065440773",
+          "start": 3,
+          "username": "Renge_Mercuro"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HhpGz2LG00",
+          "end": 50,
+          "expanded_url": "https://x.com/Renge_Mercuro/status/1741474569100427362/video/1",
+          "media_key": "7_1741474527224397824",
+          "start": 27,
+          "url": "https://t.co/HhpGz2LG00"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116798458422280229",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "7_1741474527224397824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 142
+    },
+    "referenced_tweets": [
+      {
+        "id": "1741474569100427362",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Renge_Mercuro: あけおめ〜🐉🎌 https://t.co/HhpGz2LG00"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 27366,
+        "height": 960,
+        "media_key": "7_1741474527224397824",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1741474527224397824/pu/img/umwcwBCs4g5Y5YGF.jpg",
+        "public_metrics": {
+          "view_count": 9684
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1741474527224397824/pu/vid/avc1/320x426/jE-QxuAmYwHkeqhW.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1741474527224397824/pu/vid/avc1/480x640/bjGwKlPvI6Z8Ck2_.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1741474527224397824/pu/vid/avc1/720x960/QSuPXwVMEIDR9qJR.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1741474527224397824/pu/pl/ha_I3gJysZfYDuzt.m3u8?tag=12&v=744"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1741474527224397824"
+          ],
+          "media_source_tweet_id": [
+            "1741474569100427362"
+          ]
+        },
+        "author_id": "1732356232290222080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          }
+        ],
+        "conversation_id": "2116798458422280229",
+        "created_at": "2026-11-01T07:44:15.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:44:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116798458422280229"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1119940986065440773",
+              "start": 3,
+              "username": "Renge_Mercuro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HhpGz2LG00",
+              "end": 50,
+              "expanded_url": "https://x.com/Renge_Mercuro/status/1741474569100427362/video/1",
+              "media_key": "7_1741474527224397824",
+              "start": 27,
+              "url": "https://t.co/HhpGz2LG00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116798458422280229",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "7_1741474527224397824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 142
+        },
+        "referenced_tweets": [
+          {
+            "id": "1741474569100427362",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Renge_Mercuro: あけおめ〜🐉🎌 https://t.co/HhpGz2LG00"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1741474527224397824"
+          ]
+        },
+        "author_id": "1119940986065440773",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for New Years Eve for all years.",
+              "id": "1319305164751163393",
+              "name": "New Years Eve"
+            }
+          }
+        ],
+        "conversation_id": "1741474569100427362",
+        "created_at": "2023-12-31T15:01:06.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2023-12-31T16:01:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1741474569100427362"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HhpGz2LG00",
+              "end": 31,
+              "expanded_url": "https://x.com/Renge_Mercuro/status/1741474569100427362/video/1",
+              "media_key": "7_1741474527224397824",
+              "start": 8,
+              "url": "https://t.co/HhpGz2LG00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1741474569100427362",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "7_1741474527224397824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 46,
+          "impression_count": 44421,
+          "like_count": 1046,
+          "quote_count": 11,
+          "reply_count": 80,
+          "retweet_count": 142
+        },
+        "reply_settings": "everyone",
+        "text": "あけおめ〜🐉🎌 https://t.co/HhpGz2LG00"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T11:08:15.000Z",
+        "description": "揍你哦，说真的｜绘画账号：@QY_art7｜只会过信任的人的账号@whxsa11｜https://t.co/CzctPN7Qvn：https://t.co/sd3VS9D0iN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "QY_art7"
+              },
+              {
+                "end": 40,
+                "start": 32,
+                "username": "whxsa11"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chess.com",
+                "end": 64,
+                "expanded_url": "http://chess.com",
+                "start": 41,
+                "url": "https://t.co/CzctPN7Qvn"
+              },
+              {
+                "display_url": "chess.com/member/munouka…",
+                "end": 88,
+                "expanded_url": "https://www.chess.com/member/munoukami",
+                "start": 65,
+                "url": "https://t.co/sd3VS9D0iN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@qy717171qy?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@qy717171qy?_r=1&_t=ZS-99hByKxts93",
+                "start": 0,
+                "url": "https://t.co/3zBH9Ogb7q"
+              }
+            ]
+          }
+        },
+        "id": "1732356232290222080",
+        "is_identity_verified": false,
+        "location": "神域市",
+        "most_recent_tweet_id": "2116798458422280229",
+        "name": "洇魔女だ",
+        "pinned_tweet_id": "2106608408413757881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732356232290222080/1793052183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038658610172157953/Vgc3WGox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7527,
+          "following_count": 723,
+          "like_count": 27327,
+          "listed_count": 20,
+          "media_count": 1284,
+          "tweet_count": 18257
+        },
+        "url": "https://t.co/3zBH9Ogb7q",
+        "username": "8964_Y",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-21T12:28:33.000Z",
+        "description": "紫担当🐺🪷 @Mercuro_info #レンレン病 @renren_inugoya シナモンとセブンスターが好きです",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 26,
+                "start": 20,
+                "tag": "レンレン病"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "Mercuro_info"
+              },
+              {
+                "end": 42,
+                "start": 27,
+                "username": "renren_inugoya"
+              }
+            ]
+          }
+        },
+        "id": "1119940986065440773",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116797663735853064",
+        "name": "紫月 レンゲ 【 マーキュロ 】",
+        "pinned_tweet_id": "2110690053567758382",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1119940986065440773/1630673576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110693421908369408/jTGtCPrn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26852,
+          "following_count": 342,
+          "like_count": 21958,
+          "listed_count": 218,
+          "media_count": 247,
+          "tweet_count": 7083
+        },
+        "url": "",
+        "username": "Renge_Mercuro",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
